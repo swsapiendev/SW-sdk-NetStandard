@@ -1,4 +1,4 @@
-﻿<SolicitudAceptacionRechazo Fecha="2022-09-29T13:15:09" RfcPacEnviaSolicitud="LSO1306189R5" RfcReceptor="CACX7605101P8" xmlns="http://cancelacfd.sat.gob.mx" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+﻿<SolicitudAceptacionRechazo Fecha="2022-09-29T13:15:09" RfcPacEnviaSolicitud="ICA050422AA6" RfcReceptor="CACX7605101P8" xmlns="http://cancelacfd.sat.gob.mx" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
 	<Folios>
 		<UUID>DB68450F-355B-4915-AFDC-A980497C4D70</UUID>
 		<Respuesta>Aceptacion</Respuesta>
